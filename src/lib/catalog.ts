@@ -27,20 +27,20 @@ export const CATALOG: Record<string, CatalogSlot[]> = {
       "share": 1,
       "options": [
         {
+          "id": "25183",
+          "name": "Jamoncitos de pollo congelados",
+          "price": 3,
+          "unit": "kg",
+          "packPrice": 3,
+          "image": "https://prod-mercadona.imgix.net/images/bebaada78c49c64b7dda4cf6b5726cf0.jpg?fit=crop&h=300&w=300"
+        },
+        {
           "id": "2781",
           "name": "Pollo entero",
           "price": 3.5,
           "unit": "kg",
           "packPrice": 6.65,
           "image": "https://prod-mercadona.imgix.net/images/cb8d3cd457f1c0c8bce835505ad77695.jpg?fit=crop&h=300&w=300"
-        },
-        {
-          "id": "25183",
-          "name": "Jamoncitos de pollo congelados",
-          "price": 3.5,
-          "unit": "kg",
-          "packPrice": 3.5,
-          "image": "https://prod-mercadona.imgix.net/images/bebaada78c49c64b7dda4cf6b5726cf0.jpg?fit=crop&h=300&w=300"
         },
         {
           "id": "4590",
@@ -110,17 +110,17 @@ export const CATALOG: Record<string, CatalogSlot[]> = {
         {
           "id": "25183",
           "name": "Jamoncitos de pollo congelados",
-          "price": 3.5,
+          "price": 3,
           "unit": "kg",
-          "packPrice": 3.5,
+          "packPrice": 3,
           "image": "https://prod-mercadona.imgix.net/images/bebaada78c49c64b7dda4cf6b5726cf0.jpg?fit=crop&h=300&w=300"
         },
         {
           "id": "25184",
           "name": "Alas de pollo congeladas",
-          "price": 3.7,
+          "price": 3.3,
           "unit": "kg",
-          "packPrice": 3.7,
+          "packPrice": 3.3,
           "image": "https://prod-mercadona.imgix.net/images/c57822e42dafc3bcab953b8755a6a40f.jpeg?fit=crop&h=300&w=300"
         },
         {
@@ -197,12 +197,12 @@ export const CATALOG: Record<string, CatalogSlot[]> = {
           "image": "https://prod-mercadona.imgix.net/images/af452ee749d0981858f5bfd393dccf15.jpg?fit=crop&h=300&w=300"
         },
         {
-          "id": "18765",
+          "id": "58293",
           "name": "Jamón serrano Incarlopsa",
-          "price": 8.53,
+          "price": 9.56,
           "unit": "kg",
-          "packPrice": 58,
-          "image": "https://prod-mercadona.imgix.net/images/03cbc96b14dcdfee58f5aaea497436ef.jpg?fit=crop&h=300&w=300"
+          "packPrice": 65,
+          "image": "https://prod-mercadona.imgix.net/images/7d4f3e6af6728a424824294cc851940a.jpg?fit=crop&h=300&w=300"
         },
         {
           "id": "58220",
@@ -490,7 +490,7 @@ export const CATALOG: Record<string, CatalogSlot[]> = {
           "name": "Aguacate",
           "price": 5.6,
           "unit": "kg",
-          "packPrice": 1.12,
+          "packPrice": 1.06,
           "image": "https://prod-mercadona.imgix.net/images/b1dee7e254871996d81c69a656fa4304.jpg?fit=crop&h=300&w=300"
         },
         {
@@ -861,6 +861,14 @@ export const CATALOG: Record<string, CatalogSlot[]> = {
           "image": "https://prod-mercadona.imgix.net/images/514932d49e6bf9d404520b71bb8b5267.jpg?fit=crop&h=300&w=300"
         },
         {
+          "id": "19029",
+          "name": "Aceitunas verdes con hueso aliñadas sabrosas Hacendado",
+          "price": 2.79,
+          "unit": "kg",
+          "packPrice": 1.95,
+          "image": "https://prod-mercadona.imgix.net/images/1b6e50475219c77ccb598bac9912eb8f.jpg?fit=crop&h=300&w=300"
+        },
+        {
           "id": "22910",
           "name": "Aceitunas verdes rellenas de anchoa Hacendado",
           "price": 2.86,
@@ -883,14 +891,6 @@ export const CATALOG: Record<string, CatalogSlot[]> = {
           "unit": "kg",
           "packPrice": 2.1,
           "image": "https://prod-mercadona.imgix.net/images/721f7f60fdd3a61cf65158fad5b431f1.jpg?fit=crop&h=300&w=300"
-        },
-        {
-          "id": "52734",
-          "name": "Aceitunas negras sin hueso Hacendado",
-          "price": 3,
-          "unit": "kg",
-          "packPrice": 1.05,
-          "image": "https://prod-mercadona.imgix.net/images/8ea381beaef3459b5bc9a08d9eabf509.jpg?fit=crop&h=300&w=300"
         }
       ]
     },
@@ -1069,17 +1069,17 @@ export const CATALOG: Record<string, CatalogSlot[]> = {
         {
           "id": "25183",
           "name": "Jamoncitos de pollo congelados",
-          "price": 3.5,
+          "price": 3,
           "unit": "kg",
-          "packPrice": 3.5,
+          "packPrice": 3,
           "image": "https://prod-mercadona.imgix.net/images/bebaada78c49c64b7dda4cf6b5726cf0.jpg?fit=crop&h=300&w=300"
         },
         {
           "id": "25184",
           "name": "Alas de pollo congeladas",
-          "price": 3.7,
+          "price": 3.3,
           "unit": "kg",
-          "packPrice": 3.7,
+          "packPrice": 3.3,
           "image": "https://prod-mercadona.imgix.net/images/c57822e42dafc3bcab953b8755a6a40f.jpeg?fit=crop&h=300&w=300"
         },
         {
@@ -1260,26 +1260,26 @@ export const CATALOG: Record<string, CatalogSlot[]> = {
         {
           "id": "27348",
           "name": "Refresco Coca-Cola",
-          "price": 1.05,
+          "price": 1,
           "unit": "L",
-          "packPrice": 4.18,
+          "packPrice": 3.98,
           "image": "https://prod-mercadona.imgix.net/images/25d2a48fbe8c52a3b3640284f5556924.jpg?fit=crop&h=300&w=300"
+        },
+        {
+          "id": "26997",
+          "name": "Refresco Coca-Cola zero azúcar zero cafeína",
+          "price": 2.73,
+          "unit": "L",
+          "packPrice": 10.8,
+          "image": "https://prod-mercadona.imgix.net/images/4f979bc6aee6fd6dac519a5ea4abbc15.jpg?fit=crop&h=300&w=300"
         },
         {
           "id": "27426",
           "name": "Refresco Coca-Cola zero azúcar",
-          "price": 2.73,
+          "price": 2.94,
           "unit": "L",
-          "packPrice": 10.8,
+          "packPrice": 11.64,
           "image": "https://prod-mercadona.imgix.net/images/c8c31369fbacf80d1b5e2627dfbdd452.jpg?fit=crop&h=300&w=300"
-        },
-        {
-          "id": "27184",
-          "name": "Refresco Coca-Cola light",
-          "price": 2.73,
-          "unit": "L",
-          "packPrice": 8.1,
-          "image": "https://prod-mercadona.imgix.net/images/f37edec2bd7ee6fabced1deb392160b1.jpg?fit=crop&h=300&w=300"
         }
       ]
     },
@@ -1294,7 +1294,7 @@ export const CATALOG: Record<string, CatalogSlot[]> = {
           "price": 0.37,
           "unit": "L",
           "packPrice": 0.55,
-          "image": "https://prod-mercadona.imgix.net/images/24c4eeaae78fda9ffb5b645c2b7a86db.jpg?fit=crop&h=300&w=300"
+          "image": "https://prod-mercadona.imgix.net/images/305ef50d902cd5153a21fbba512fb8b1.jpg?fit=crop&h=300&w=300"
         },
         {
           "id": "21730",
@@ -1469,7 +1469,7 @@ export const CATALOG: Record<string, CatalogSlot[]> = {
           "price": 1.67,
           "unit": "L",
           "packPrice": 1.25,
-          "image": "https://prod-mercadona.imgix.net/images/4024d09f60ed7292de7e80000d777d41.jpg?fit=crop&h=300&w=300"
+          "image": "https://prod-mercadona.imgix.net/images/5d99c0adc535cc90f56e3ad397cf17cf.jpg?fit=crop&h=300&w=300"
         },
         {
           "id": "66105",
@@ -1621,7 +1621,7 @@ export const CATALOG: Record<string, CatalogSlot[]> = {
           "name": "Tomate canario",
           "price": 2.2,
           "unit": "kg",
-          "packPrice": 0.37,
+          "packPrice": 0.35,
           "image": "https://prod-mercadona.imgix.net/images/74f33f458b7f5fa55cdb4490730cccd8.jpg?fit=crop&h=300&w=300"
         },
         {
@@ -1629,7 +1629,7 @@ export const CATALOG: Record<string, CatalogSlot[]> = {
           "name": "Tomate ensalada",
           "price": 2.5,
           "unit": "kg",
-          "packPrice": 0.53,
+          "packPrice": 0.48,
           "image": "https://prod-mercadona.imgix.net/images/ccb2b42ba2bb6a7b692dac6101074709.jpg?fit=crop&h=300&w=300"
         },
         {
@@ -1645,7 +1645,7 @@ export const CATALOG: Record<string, CatalogSlot[]> = {
           "name": "Rama de Tomates",
           "price": 2.6,
           "unit": "kg",
-          "packPrice": 1.74,
+          "packPrice": 1.87,
           "image": "https://prod-mercadona.imgix.net/images/b865049658bc89eaf2131c967ee4d57e.jpg?fit=crop&h=300&w=300"
         }
       ]
@@ -1684,7 +1684,7 @@ export const CATALOG: Record<string, CatalogSlot[]> = {
           "name": "Pimiento verde freír",
           "price": 2.5,
           "unit": "kg",
-          "packPrice": 0.25,
+          "packPrice": 0.3,
           "image": "https://prod-mercadona.imgix.net/images/ace6cddb107859b9d019cdd773ffda00.jpg?fit=crop&h=300&w=300"
         },
         {
@@ -1700,7 +1700,7 @@ export const CATALOG: Record<string, CatalogSlot[]> = {
           "name": "Pimiento rojo",
           "price": 2.9,
           "unit": "kg",
-          "packPrice": 0.99,
+          "packPrice": 0.96,
           "image": "https://prod-mercadona.imgix.net/images/6a280610f9bfadf9b78b2197c21acfae.jpeg?fit=crop&h=300&w=300"
         }
       ]
@@ -1741,7 +1741,7 @@ export const CATALOG: Record<string, CatalogSlot[]> = {
           "name": "Patata",
           "price": 1.9,
           "unit": "kg",
-          "packPrice": 0.46,
+          "packPrice": 0.48,
           "image": "https://prod-mercadona.imgix.net/images/12ec1b808bbcbc2d5ad6b40d9021cf76.jpg?fit=crop&h=300&w=300"
         },
         {
@@ -1853,7 +1853,7 @@ export const CATALOG: Record<string, CatalogSlot[]> = {
           "name": "Patata",
           "price": 1.9,
           "unit": "kg",
-          "packPrice": 0.46,
+          "packPrice": 0.48,
           "image": "https://prod-mercadona.imgix.net/images/12ec1b808bbcbc2d5ad6b40d9021cf76.jpg?fit=crop&h=300&w=300"
         },
         {
@@ -1949,7 +1949,7 @@ export const CATALOG: Record<string, CatalogSlot[]> = {
           "name": "Patata",
           "price": 1.9,
           "unit": "kg",
-          "packPrice": 0.46,
+          "packPrice": 0.48,
           "image": "https://prod-mercadona.imgix.net/images/12ec1b808bbcbc2d5ad6b40d9021cf76.jpg?fit=crop&h=300&w=300"
         },
         {
@@ -2006,7 +2006,7 @@ export const CATALOG: Record<string, CatalogSlot[]> = {
           "name": "Patata",
           "price": 1.9,
           "unit": "kg",
-          "packPrice": 0.46,
+          "packPrice": 0.48,
           "image": "https://prod-mercadona.imgix.net/images/12ec1b808bbcbc2d5ad6b40d9021cf76.jpg?fit=crop&h=300&w=300"
         },
         {
@@ -2167,23 +2167,23 @@ export const CATALOG: Record<string, CatalogSlot[]> = {
           "name": "Piña",
           "price": 1.9,
           "unit": "kg",
-          "packPrice": 3.63,
+          "packPrice": 3.91,
           "image": "https://prod-mercadona.imgix.net/images/9dd42248e51d82317d3e48eaa166d56e.jpg?fit=crop&h=300&w=300"
         },
         {
           "id": "3506",
           "name": "Melón piel de sapo",
-          "price": 2.2,
+          "price": 1.95,
           "unit": "kg",
-          "packPrice": 7.08,
+          "packPrice": 6.3,
           "image": "https://prod-mercadona.imgix.net/images/bd4459355f58bc265a2c6720b688e3c3.jpg?fit=crop&h=300&w=300"
         },
         {
           "id": "3515",
           "name": "Medio melón piel de sapo",
-          "price": 2.6,
+          "price": 2.35,
           "unit": "kg",
-          "packPrice": 4.21,
+          "packPrice": 3.71,
           "image": "https://prod-mercadona.imgix.net/images/2d034c1b80642d033f7b5aecd3fb8269.jpg?fit=crop&h=300&w=300"
         },
         {
@@ -2192,7 +2192,7 @@ export const CATALOG: Record<string, CatalogSlot[]> = {
           "price": 5.6,
           "unit": "kg",
           "packPrice": 3.36,
-          "image": "https://prod-mercadona.imgix.net/images/386783ad8510e061d8ad0277b460a5f1.jpeg?fit=crop&h=300&w=300"
+          "image": "https://prod-mercadona.imgix.net/images/bcc58a883ebd7b2472aa194456229e78.jpeg?fit=crop&h=300&w=300"
         },
         {
           "id": "3321",
@@ -2303,7 +2303,7 @@ export const CATALOG: Record<string, CatalogSlot[]> = {
           "price": 5.6,
           "unit": "kg",
           "packPrice": 3.36,
-          "image": "https://prod-mercadona.imgix.net/images/386783ad8510e061d8ad0277b460a5f1.jpeg?fit=crop&h=300&w=300"
+          "image": "https://prod-mercadona.imgix.net/images/bcc58a883ebd7b2472aa194456229e78.jpeg?fit=crop&h=300&w=300"
         },
         {
           "id": "3321",
@@ -2324,9 +2324,9 @@ export const CATALOG: Record<string, CatalogSlot[]> = {
         {
           "id": "5501",
           "name": "Arándanos",
-          "price": 14.89,
+          "price": 14.22,
           "unit": "kg",
-          "packPrice": 3.35,
+          "packPrice": 3.2,
           "image": "https://prod-mercadona.imgix.net/images/a5073f7984f7ca2b4cca209439afa9ef.jpg?fit=crop&h=300&w=300"
         },
         {
@@ -2430,7 +2430,7 @@ export const CATALOG: Record<string, CatalogSlot[]> = {
           "name": "Tomate canario",
           "price": 2.2,
           "unit": "kg",
-          "packPrice": 0.37,
+          "packPrice": 0.35,
           "image": "https://prod-mercadona.imgix.net/images/74f33f458b7f5fa55cdb4490730cccd8.jpg?fit=crop&h=300&w=300"
         },
         {
@@ -2446,7 +2446,7 @@ export const CATALOG: Record<string, CatalogSlot[]> = {
           "name": "Tomate ensalada",
           "price": 2.5,
           "unit": "kg",
-          "packPrice": 0.53,
+          "packPrice": 0.48,
           "image": "https://prod-mercadona.imgix.net/images/ccb2b42ba2bb6a7b692dac6101074709.jpg?fit=crop&h=300&w=300"
         }
       ]
@@ -2618,6 +2618,14 @@ export const CATALOG: Record<string, CatalogSlot[]> = {
           "image": "https://prod-mercadona.imgix.net/images/514932d49e6bf9d404520b71bb8b5267.jpg?fit=crop&h=300&w=300"
         },
         {
+          "id": "19029",
+          "name": "Aceitunas verdes con hueso aliñadas sabrosas Hacendado",
+          "price": 2.79,
+          "unit": "kg",
+          "packPrice": 1.95,
+          "image": "https://prod-mercadona.imgix.net/images/1b6e50475219c77ccb598bac9912eb8f.jpg?fit=crop&h=300&w=300"
+        },
+        {
           "id": "22910",
           "name": "Aceitunas verdes rellenas de anchoa Hacendado",
           "price": 2.86,
@@ -2640,14 +2648,6 @@ export const CATALOG: Record<string, CatalogSlot[]> = {
           "unit": "kg",
           "packPrice": 2.1,
           "image": "https://prod-mercadona.imgix.net/images/721f7f60fdd3a61cf65158fad5b431f1.jpg?fit=crop&h=300&w=300"
-        },
-        {
-          "id": "52734",
-          "name": "Aceitunas negras sin hueso Hacendado",
-          "price": 3,
-          "unit": "kg",
-          "packPrice": 1.05,
-          "image": "https://prod-mercadona.imgix.net/images/8ea381beaef3459b5bc9a08d9eabf509.jpg?fit=crop&h=300&w=300"
         }
       ]
     },
@@ -3038,23 +3038,23 @@ export const CATALOG: Record<string, CatalogSlot[]> = {
           "name": "Piña",
           "price": 1.9,
           "unit": "kg",
-          "packPrice": 3.63,
+          "packPrice": 3.91,
           "image": "https://prod-mercadona.imgix.net/images/9dd42248e51d82317d3e48eaa166d56e.jpg?fit=crop&h=300&w=300"
         },
         {
           "id": "3506",
           "name": "Melón piel de sapo",
-          "price": 2.2,
+          "price": 1.95,
           "unit": "kg",
-          "packPrice": 7.08,
+          "packPrice": 6.3,
           "image": "https://prod-mercadona.imgix.net/images/bd4459355f58bc265a2c6720b688e3c3.jpg?fit=crop&h=300&w=300"
         },
         {
           "id": "3515",
           "name": "Medio melón piel de sapo",
-          "price": 2.6,
+          "price": 2.35,
           "unit": "kg",
-          "packPrice": 4.21,
+          "packPrice": 3.71,
           "image": "https://prod-mercadona.imgix.net/images/2d034c1b80642d033f7b5aecd3fb8269.jpg?fit=crop&h=300&w=300"
         },
         {
@@ -3109,7 +3109,7 @@ export const CATALOG: Record<string, CatalogSlot[]> = {
           "name": "Manzana roja dulce",
           "price": 2,
           "unit": "kg",
-          "packPrice": 0.4,
+          "packPrice": 0.42,
           "image": "https://prod-mercadona.imgix.net/images/4287bde2a6bab7877b74f79e7d989d8c.jpg?fit=crop&h=300&w=300"
         },
         {
@@ -3130,26 +3130,26 @@ export const CATALOG: Record<string, CatalogSlot[]> = {
         {
           "id": "3824",
           "name": "Banana",
-          "price": 1.55,
+          "price": 1.1,
           "unit": "kg",
-          "packPrice": 0.26,
+          "packPrice": 0.19,
           "image": "https://prod-mercadona.imgix.net/images/69edef3541bbf3f4b7173c9d617a5698.jpg?fit=crop&h=300&w=300"
+        },
+        {
+          "id": "3819",
+          "name": "Plátano de Canarias IGP",
+          "price": 2.75,
+          "unit": "kg",
+          "packPrice": 0.44,
+          "image": "https://prod-mercadona.imgix.net/images/e4a37940916985bf5ca166e266580c37.jpg?fit=crop&h=300&w=300"
         },
         {
           "id": "3132",
           "name": "Plátano macho",
           "price": 2.9,
           "unit": "kg",
-          "packPrice": 0.81,
+          "packPrice": 0.84,
           "image": "https://prod-mercadona.imgix.net/images/c22baa2a17de06fbf8477ef25392b7ca.jpg?fit=crop&h=300&w=300"
-        },
-        {
-          "id": "3819",
-          "name": "Plátano de Canarias IGP",
-          "price": 2.95,
-          "unit": "kg",
-          "packPrice": 0.47,
-          "image": "https://prod-mercadona.imgix.net/images/e4a37940916985bf5ca166e266580c37.jpg?fit=crop&h=300&w=300"
         }
       ]
     },
@@ -3171,7 +3171,7 @@ export const CATALOG: Record<string, CatalogSlot[]> = {
           "name": "Naranja de mesa",
           "price": 1.95,
           "unit": "kg",
-          "packPrice": 0.59,
+          "packPrice": 0.6,
           "image": "https://prod-mercadona.imgix.net/images/e9ff28c3b115649df7138f0f51dd1f9f.jpg?fit=crop&h=300&w=300"
         },
         {
@@ -3203,7 +3203,7 @@ export const CATALOG: Record<string, CatalogSlot[]> = {
           "name": "Kiwi verde",
           "price": 3.35,
           "unit": "kg",
-          "packPrice": 0.34,
+          "packPrice": 0.37,
           "image": "https://prod-mercadona.imgix.net/images/49e3e74a455daf4169248dfb52ae9a6d.jpg?fit=crop&h=300&w=300"
         }
       ]
@@ -3652,7 +3652,7 @@ export const BASICS: Record<string, BasicProduct> = {
   },
   "azucar": {
     "name": "Azúcar blanco Hacendado",
-    "price": 0.9,
+    "price": 0.85,
     "image": "https://prod-mercadona.imgix.net/images/d4d149e50a08ff20835228b416a0484b.jpg?fit=crop&h=300&w=300"
   },
   "condimentos": {
